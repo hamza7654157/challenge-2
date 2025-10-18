@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Délices du Monde</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff8f0;
+    }
+
+    header {
+      background-color: #ff7043;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    header p {
+      margin: 5px 0 0;
+      font-size: 16px;
+    }
+
+    .recipes-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      padding: 40px 20px;
+    }
+
+    .recipe-card {
+      background-color: white;
+      width: 250px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .recipe-card:hover {
+      transform: scale(1.03);
+    }
+
+    .recipe-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .recipe-card h3 {
+      margin: 10px;
+      font-size: 18px;
+      color: #e64a19;
+      text-align: center;
+    }
+
+    .footer {
+      background-color: #ff7043;
+      text-align: center;
+      color: white;
+      padding: 10px;
+      margin-top: 40px;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .recipes-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Délices du Monde</h1>
+    <p>Explorez les plats les plus célèbres du monde entier</p>
+  </header>
+
+  <section class="recipes-container">
+    <div class="recipe-card">
+      <img src="https://cookingwithcocktailrings.com/wp-content/uploads/2021/11/Birria-Tacos-114.jpg" alt="Tacos Mexicains">
+      <h3><a href="Tacos Mexicains"> Tacos Mexicains</a> </h3>
+     </div>
+    <div class="recipe-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Supreme_pizza.jpg" alt="Pizza Italienne">
+      <h3><a href="Pizza Margherita.html">Pizza Margherita</a></h3>
+    </div>
+    <div class="recipe-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Sushi_platter.jpg" alt="Sushi Japonais">
+      <h3><a href="Sushi Japonais.html">Sushi Japonais</a></h3>
+    </div>
+    <div class="recipe-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/RedDot_Burger.jpg" alt="Hamburger Américain">
+      <h3><a href="Hamburger Américain.html">Hamburger Américain</a></h3>
+    </div>
+    <div class="recipe-card">
+      <img src="https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480_1_5x/img/recipe/ras/Assets/D3FE131E-EB10-46E8-9E93-5E178323751D/Derivates/A0B1EE28-94D2-4922-B871-CFB63832A281.jpg" alt="Couscous">
+      <h3><a href="couscous maghrébin.html">couscous Maghrébin</a></h3>
+    </div>
+    <div class="recipe-card">
+      <img src="https://images.ricardocuisine.com/services/recipes/7930.jpg" alt="Paella Espagnole">
+      <h3><a href="paella espagnole.html"> Paella Espagnole</a></h3>
+    </div>
+    <div class="recipe-card">
+      <img src="https://www.asianmarket.fr/media/recipe/image/7/0/70e74ac43bd64f57bc3a0349c035e8de__.jpg" alt="Nouilles Chinoises">
+      <h3><a href="Nouilles Chinoises.html"> Nouilles Chinoises</a></h3>
+    </div>
+    <div class="recipe-card">
+      <img src="https://www.allrecipes.com/thmb/6uq9V4KAgdaAwWeok2SBTMAW-C4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/AR-20931-french-crepes-DDMFS-4x3-490f1c34813544df81e495e4fc08a52b.jpg" alt="Crêpes Françaises">
+      <h3><a href="Crèpes Francaises.html">Crêpes Françaises</a></h3>
+    </div>
+  </section>
+
+  <footer class="footer">
+    &copy; 2025 Délices du Monde — Tous droits réservés.
+  </footer>
+
+</body>
+</html>
